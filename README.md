@@ -8,4 +8,6 @@ This repository is created to practice GitHub features.
 - Improving workflow
 
 ## Author
-Sri Charan
+Vemireddy Bhavana
+
+- Second update for achievements
